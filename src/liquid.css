@@ -1,0 +1,68 @@
+@font-face{font-family:Barlow;src:url('/brand/barlow-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url('/brand/barlow-700.woff2') format('woff2');font-weight:600 800;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('/brand/barlow-condensed-700.woff2') format('woff2');font-weight:600 800;font-display:swap}
+:root{scrollbar-gutter:stable;background:#0b0a0e;color-scheme:dark}
+:root:has(.app.light){background:#f5eff8;color-scheme:light}
+.app{
+ --bg:#0b0a0e;--surface:#28232f;--rail:rgba(25,21,30,.93);--field:#0f0d14e8;--raised:#ece0ff12;--line:#e5ceff2b;
+ --text:#fcf2ff;--muted:#e0d4e8;--accent:#f995d2;--accent-ink:#260f30;--selected:#f995d225;
+ --good:#9ce5ca;--caution:#f2d090;--bad:#ffc4ce;--missing:#bcaec9;--blue:#cbabf8;
+ --glass-fill:linear-gradient(155deg,#2d2736d9,#17141de8 76%);--glass-edge:#e5ceff2b;--glass-highlight:#f3dcff15;
+ --glass-shadow:0 10px 28px #05040844;--shell-shadow:0 14px 36px #05040855;--popover:#211b29f5;
+ --control-ring:#f995d21f;--radius-control:12px;--radius-panel:16px;--glass-blur:16px;
+ font-family:Barlow,'Segoe UI',sans-serif;font-size:15px;line-height:1.48;
+ background:radial-gradient(ellipse 54rem 38rem at 9% 0%,#46315175,transparent 75%),radial-gradient(ellipse 47rem 36rem at 99% 35%,#45304950,transparent 80%),var(--bg);
+ background-attachment:fixed;padding:18px 18px 18px 238px;
+}
+.app.light{
+ --bg:#f5eff8;--surface:#fffaff;--rail:#fcf7ffe8;--field:#fff9ffeb;--raised:#67417e0e;--line:#76588338;
+ --text:#291c35;--muted:#624b71;--accent:#873260;--accent-ink:#fff5fc;--selected:#b774a21b;
+ --good:#18674f;--caution:#78510c;--bad:#aa304e;--missing:#735b81;--blue:#75489b;
+ --glass-fill:linear-gradient(155deg,#fffaffec,#f1e8f7e8 76%);--glass-edge:#76588338;--glass-highlight:#ffffffcc;
+ --glass-shadow:0 10px 28px #47255312;--shell-shadow:0 14px 36px #47255316;--popover:#fff9fff7;--control-ring:#87326018;
+ background:radial-gradient(ellipse 54rem 38rem at 9% 0%,#e5cced80,transparent 75%),radial-gradient(ellipse 47rem 36rem at 99% 35%,#efd3e580,transparent 80%),var(--bg);
+}
+.app main{background:transparent;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0 10px;min-height:calc(100dvh - 36px)}
+.app .sidebar{inset:18px auto 18px 18px;width:202px;background:var(--glass-fill);border-radius:20px;padding:18px 12px 12px;backdrop-filter:blur(16px)}
+.app .sidebar .brand{gap:5px;margin-bottom:30px}.app .brand strong{font-family:'Barlow Condensed',sans-serif!important;font-size:24px!important;font-weight:700!important}
+.app .sidebar nav button{font-size:14px;min-height:44px}.app .sidebar nav button.active{border-color:#b48ac5;background:#f995d225;color:var(--text)}
+.app.light .sidebar nav button.active{border-color:#93649f;background:#b774a21b}
+.app .topbar{padding:10px 14px;margin-bottom:18px;background:var(--glass-fill);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(16px);box-shadow:inset 0 1px var(--glass-highlight)}
+.app .search{border:0;background:none;padding:0;height:36px}.app .search input{font-size:14px}.app .search kbd{background:var(--raised)}
+.app .theme-button{background:transparent;border-color:var(--line)}
+.app .demo-banner{margin-bottom:16px;padding-inline:4px;min-height:36px}.app .language-control,.app .demo-banner b,.app .demo-banner>span{font-size:12px}
+.app .page-heading{position:relative;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:20px;padding:24px 26px;margin:0 0 18px;background:linear-gradient(110deg,#21162b,#271238 64%,#512043)}
+.app.light .page-heading{background:linear-gradient(110deg,#f4e4f8,#e3d2ed 64%,#efcfe4)}
+.app .page-heading::before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 35% 140% at 95% 0%,#b9509e38,transparent 80%);pointer-events:none}
+.app .page-heading h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.5rem,3.6vw,3.3rem);font-weight:700;letter-spacing:-.025em}
+.app .page-heading p,.app .page-heading .home-description{font-size:15px}.app .app-info{font-size:12px;margin-top:10px}
+.app :is(h2,h3){font-family:'Barlow Condensed',sans-serif;line-height:1.12;font-weight:700}.app h2{font-size:25px;letter-spacing:-.02em}.app h3{font-size:21px}
+.app :is(.primary,.secondary){border-radius:999px;font-family:Barlow,sans-serif;font-weight:700;font-size:14px;padding:10px 17px;min-height:42px}
+.app .primary{background:#f09bd9;color:#260f30;border-color:#f5b2e5;box-shadow:inset 0 1px #ffd8f055,0 5px 15px #08040d33}
+.app.light .primary{background:#873260;color:#fff5fc;border-color:#873260}
+.app .secondary{background:var(--field);border-color:#796786;color:var(--text)}.app.light .secondary{border-color:#9676a4}
+.app .secondary:hover:not(:disabled){background:var(--selected);border-color:var(--accent)}.app .primary:hover:not(:disabled){background:#ffb0e6;box-shadow:0 7px 18px #08040d44}
+.app.light .primary:hover:not(:disabled){background:#a34379}
+.app :is(.panel,.avatar-editor){background:var(--glass-fill);border-color:var(--glass-edge);box-shadow:inset 0 1px var(--glass-highlight)}
+.app .stats{gap:12px}.app .stats .stat{background:var(--glass-fill);border-radius:16px;min-height:104px;padding:15px;box-shadow:inset 0 1px var(--glass-highlight)}
+.app .stat strong,.app .detail-stat strong{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.015em}
+.app .stat p{font-size:13px}.app .stat small{font-size:11px}.app .stats .stat-icon{width:24px}.app .stat-icon svg{width:20px;height:20px}
+.app .panel-head p{font-size:13px}.app .panel-head{padding:19px 20px}.app .spectrum-panel .panel-head{padding-bottom:14px}
+.app .spectrum-service{font-size:13px}.app .spectrum-row{min-height:38px}.app .spectrum-cell{min-height:38px}.app .spectrum-legend span{font-size:12px}
+.app .status-tabs button{font-size:12px;padding:7px 9px}.app .range-tabs button{font-size:12px}.app .range-tabs{background:var(--field);border-radius:12px}
+.app .service-name strong{font-size:14px}.app .service-name small{font-size:12px}.app :is(th,.table-foot){font-size:12px}.app td{font-size:13px;height:64px}
+.app .service-icon{background:#a677c52b;color:var(--accent);box-shadow:none}.app .badge{font-size:11px}.app .status{font-size:12px}
+.app .incident-text strong{font-size:14px}.app .incident-text small{font-size:12px}.app .text-button{font-size:12px}.app .incident-list{padding-inline:20px}
+.app .controls-panel p{font-size:14px}.app .inline-controls label,.app .form label{font-size:14px}.app .controls-panel{align-items:center}
+.app :is(input,textarea,select){font-family:Barlow,sans-serif;font-size:14px}.app :is(input,textarea,select):not(.search input){border-color:#796786}
+.app.light :is(input,textarea,select):not(.search input){border-color:#9676a4}
+.app select::picker(select){background:var(--popover)}.app dialog{background:var(--glass-fill),var(--popover);border-radius:20px;backdrop-filter:none;-webkit-backdrop-filter:none}.app .modal-head{background:var(--popover)}
+.app .modal-head h2{font-size:27px}.app .form{gap:19px}.app .form p{font-size:14px}.app .form label small{font-size:12px}
+.app .chart-panel{background:var(--glass-fill)}.app .chart{height:220px}.app .chart-legend,.app .analytics-note{font-size:12px}.app .report-note p{font-size:14px}
+.app .sidebar-profile-name{font-size:13px}.app .collection small{font-size:12px!important}.app .collection-title{font-size:13px!important}
+.app .app-footer{font-size:11px}.app .sample-content{font-size:15px}.app .sample-result{min-height:64px}.app .sample-result strong{font-family:'Barlow Condensed',sans-serif;font-size:25px}
+@media(max-width:1280px){.app{padding:14px 14px 14px 224px}.app .sidebar{inset:14px auto 14px 14px;width:194px}.app main{padding-inline:0}.app .page-heading:has(.home-description){grid-template-columns:minmax(0,1fr)}.app .heading-actions{justify-self:start}}
+@media(max-width:950px){.app .stats .stat{min-height:110px}.app .stats .stat:nth-child(2),.app .stats .stat:nth-child(-n+2){border:1px solid var(--glass-edge)}.app .integration-grid{grid-template-columns:1fr}.app .page-heading{padding:22px}}
+@media(max-width:680px){.app,.app.light{padding:10px;background-attachment:scroll}.app main{padding:0;border-radius:0}.app .sidebar{inset:10px auto 10px 10px;width:min(270px,calc(100vw - 40px))}.app .sidebar.open{background:var(--glass-fill),var(--popover)}.app .topbar{padding:9px 10px;gap:7px}.app .search input{font-size:12px}.app .demo-banner{padding:0 3px;margin-bottom:14px}.app .page-heading{padding:22px 18px}.app .page-heading h1{font-size:40px}.app .page-heading .home-description,.app .page-heading p{font-size:14px}.app .page-heading:has(.home-description) .heading-actions{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}.app .page-heading:has(.home-description) .heading-actions>button{font-size:12px;min-height:46px;padding:8px 10px;white-space:normal}.app .stats{gap:10px}.app .stats .stat{padding:14px 12px;min-height:117px}.app .stat strong{font-size:29px}.app .stat p{font-size:12px}.app .stat small{font-size:10px}.app .panel-head{padding:17px 15px}.app h2{font-size:24px}.app .spectrum-legend span{font-size:11px}.app .spectrum-service{font-size:11px}.app .range-tabs button{padding-inline:8px}.app .form-grid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.app *, .app *::before{animation:none!important;transition:none!important}}
+@media(forced-colors:active){.app,.app.light{background:Canvas;color:CanvasText}.app .page-heading,.app .panel,.app .topbar,.app .sidebar{background:Canvas;border:1px solid CanvasText}}

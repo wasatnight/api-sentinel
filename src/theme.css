@@ -1,0 +1,6 @@
+/* Preserve existing geometry while the shared glass system owns visual styling. */
+@layer legacy;
+@import './styles.css' layer(legacy);
+@import './spectrum.css' layer(legacy);
+@import './glass.css';
+@import './liquid.css';

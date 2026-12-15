@@ -22,3 +22,12 @@ Public code repository: https://github.com/wasatnight/api-sentinel . Code was pu
 ## Known remaining limits
 
 Local app, no authentication/multiuser authorization, no email/webhook delivery, no automatic retention. Reference-art permissions, Alignerr eligibility require confirmation. The owner approved public wasatnight/api-sentinel and MIT licensing on 2026-11-01. The private HTTPCore adapter remains a dependency-coupling risk. An independent security/legal audit has not been performed.
+
+## 2026-12-15 · StreamVox visual refresh
+
+- Isolated working copy; original desktop installation, candidate runtime data and prior restoration archive preserved.
+- Existing backend, data hooks and App business handlers unchanged.
+- 24 frontend tests passed; TypeScript, local application build and GitHub Pages build passed.
+- Pages entry paths, stylesheet references and self-hosted fonts checked by tests/pages-build.test.mjs.
+- Browser reviewed all seven local routes, both themes, English/Spanish, the mobile drawer and simulated recovery from HTTP 503 through degraded to healthy. Fresh dashboard, report and mobile screenshots use read-only fictional fixtures. Mobile panels fit client width (375px at a 390px viewport) with 10px gutters. Public headings verified at 52px desktop and 38px mobile. No external endpoint was probed. GitHub push, new remote CI and Pages publication remain pending.
+- Backend/PostgreSQL tests were not rerun in this refresh. Existing validation results above are historical.

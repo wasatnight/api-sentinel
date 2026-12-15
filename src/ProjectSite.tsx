@@ -1,0 +1,33 @@
+import { useLanguage } from './hooks/useLanguage';
+import { usePreferences } from './hooks/usePreferences';
+import { SampleWorkspace } from './components/SampleWorkspace';
+import { Activity, ArrowDown, ArrowUpRight, CheckCheck, Download, Github, Globe2, Moon, Sun } from 'lucide-react';
+import './site.css';
+const logo = new URL('./assets/api-sentinel-logo.png', import.meta.url).href;
+const dashboardDark = new URL('../docs/screenshots/dashboard-dark.jpg', import.meta.url).href;
+const dashboardLight = new URL('../docs/screenshots/dashboard-light.jpg', import.meta.url).href;
+const report = new URL('../docs/screenshots/reports-light.jpg', import.meta.url).href;
+const repo = 'https://github.com/wasatnight/api-sentinel';
+export function ProjectSite() {
+ const {language, setLanguage} = useLanguage();
+ const {preferences,save} = usePreferences();
+ const light = preferences.theme === 'light';
+ const copy = (en:string,es:string) => language === 'es' ? es : en;
+ return <div className={'app project-site' + (light?' light':'')}>
+  <header className="site-nav"><a className="site-brand" href="#top"><img src={logo} width="52" height="52" alt=""/><strong>API Sentinel</strong></a>
+   <nav aria-label={copy('Website navigation','Navegación del sitio')}><a href="#inside">{copy('The app','La app')}</a><a href="#try">{copy('Try it','Probar')}</a><a href={repo}><Github size={16}/>GitHub</a></nav>
+   <div className="site-preferences"><button className="icon-button" aria-label={copy('Switch theme','Cambiar tema')} onClick={()=>save({...preferences,theme:light?'dark':'light'})}>{light?<Moon size={19}/>:<Sun size={19}/>}</button><button className="secondary" onClick={()=>setLanguage(language==='es'?'en':'es')} aria-label={copy('Switch to Spanish','Cambiar a inglés')}><Globe2 size={16}/>{language==='es'?'ES':'EN'}</button></div>
+  </header>
+  <main className="site-main" id="top"><section className="site-hero"><h1>{copy('Your APIs.','Tus APIs.')}<br/><span>{copy('In sight.','A la vista.')}</span></h1><p>{copy('Availability, response times and incidents. A clear view of your services, from a workspace that runs on your own machine.','Disponibilidad, tiempos de respuesta e incidentes. Una vista clara de tus servicios, desde un espacio que se ejecuta en tu computadora.')}</p>
+   <div className="site-actions"><a className="primary" href="#try"><Activity size={18}/>{copy('Try the sample','Probar el ejemplo')}</a><a className="secondary" href={repo+'/archive/refs/heads/main.zip'}><Download size={17}/>{copy('Download source','Descargar código')}</a></div><small className="site-scope">{copy('Local monitoring · Open source · English & Spanish','Monitoreo local · Código abierto · Inglés y español')}</small>
+   <a className="site-preview" href="#inside" aria-label={copy('Explore the application screenshots','Explorar capturas de la aplicación')}><img src={light?dashboardLight:dashboardDark} alt={copy('API Sentinel dashboard with fictional service data','Panel de API Sentinel con datos ficticios de servicios')} width="1440" height="1000"/><span><CheckCheck size={16}/>{copy('Actual app · fictional data','App real · datos ficticios')}<ArrowDown size={15}/></span></a>
+  </section>
+  <section className="site-story" id="inside"><div><h2>{copy('From a failed check','De un check fallido')}<br/>{copy('to the full picture.','al panorama completo.')}</h2><p>{copy('Track authorized GET and HEAD endpoints, examine the hours around an incident, and export the samples behind your reports.','Supervisa endpoints GET y HEAD autorizados, examina las horas alrededor de un incidente y exporta las muestras detrás de tus reportes.')}</p><a href={repo+'#install-and-run'}>{copy('Set up your workspace','Configura tu espacio')}<ArrowUpRight size={17}/></a></div>
+   <dl><div><dt>{copy('Services & checks','Servicios y checks')}</dt><dd>{copy('Collections, expected HTTP status ranges, pause/resume and manual checks.','Colecciones, rangos HTTP esperados, pausa/reanudación y checks manuales.')}</dd></div><div><dt>{copy('Incidents & alerts','Incidentes y alertas')}</dt><dd>{copy('Failure and recovery history, with an in-app alert inbox.','Historial de fallos y recuperación, con bandeja de alertas dentro de la app.')}</dd></div><div><dt>{copy('Reports with context','Reportes con contexto')}</dt><dd>{copy('Measured availability, latency percentiles and CSV export. Empty periods stay empty.','Disponibilidad medida, percentiles de latencia y exportación CSV. Los períodos vacíos se mantienen vacíos.')}</dd></div></dl>
+  </section>
+  <figure className="site-report"><img src={report} alt={copy('Light-theme report with fictional latency statistics','Reporte claro con estadísticas de latencia ficticias')} width="1440" height="1000" loading="lazy"/><figcaption>{copy('A complementary light theme. The same data and controls. All screenshots use fictional fixtures.','Un tema claro complementario. Los mismos datos y controles. Todas las capturas usan datos ficticios.')}</figcaption></figure>
+  <section className="site-demo" id="try"><div><h2>{copy('Watch a service recover.','Mira cómo se recupera un servicio.')}</h2><p>{copy('Start with a simulated HTTP 503. Run two sample checks to see a degraded response, then recovery. This exercise makes no network requests.','Comienza con un HTTP 503 simulado. Ejecuta dos checks de ejemplo para ver una respuesta degradada y después la recuperación. Este ejercicio no hace solicitudes de red.')}</p></div><section className="panel" aria-label={copy('Interactive fictional example','Ejemplo ficticio interactivo')}><SampleWorkspace/></section></section>
+  <section className="site-install"><h2>{copy('Keep the monitoring local.','Mantén el monitoreo en local.')}</h2><p>{copy('GitHub Pages hosts this presentation and the sample exercise. Real monitoring runs with Python, FastAPI and PostgreSQL on your machine; this site cannot monitor your servers.','GitHub Pages aloja esta presentación y el ejercicio de ejemplo. El monitoreo real usa Python, FastAPI y PostgreSQL en tu computadora; este sitio no puede supervisar tus servidores.')}</p><div className="site-actions"><a className="primary" href={repo+'#install-and-run'}>{copy('Installation guide','Guía de instalación')}<ArrowUpRight size={17}/></a><a className="secondary" href={repo+'/blob/main/SECURITY.md'}>{copy('Security & scope','Seguridad y alcance')}</a></div></section>
+  </main><footer className="site-footer"><a className="site-brand" href="#top"><strong>API Sentinel</strong></a><span>© 2026 wasatnight · MIT</span><a href={repo}>GitHub<ArrowUpRight size={15}/></a></footer>
+ </div>;
+}

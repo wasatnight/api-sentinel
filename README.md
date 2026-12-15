@@ -1,5 +1,9 @@
 # API Sentinel
 
+**Your APIs. In sight.** Local HTTP monitoring in the Violeta Líquida visual language of StreamVox.
+
+[Visit the website](https://wasatnight.github.io/api-sentinel/) · [Try the interactive sample](https://wasatnight.github.io/api-sentinel/#try) · [Download source](https://github.com/wasatnight/api-sentinel/archive/refs/heads/main.zip)
+
 A local HTTP service monitor with a React dashboard, a FastAPI scheduler and PostgreSQL history. Prepared as a candidate for Alignerr LBLX135; acceptance has not been granted or verified.
 
 ## Implemented
@@ -13,12 +17,35 @@ A local HTTP service monitor with a React dashboard, a FastAPI scheduler and Pos
 
 Scheduled checks continue only while the backend is running. Profile, images, language and theme are stored in the browser; monitoring history is in PostgreSQL. CSV exports neutralize spreadsheet formulas in text fields. Availability measures observed checks, not continuous uptime or a contractual SLA.
 
-## Preview
+## Violeta Líquida
 
-These are **fictional, inserted fixtures**, not measured results from a customer's or the author's servers. All fixture services are paused and the monitoring engine is disabled. No profile photo or operational data from the existing installation was copied.
+Black and translucent graphite surfaces, quiet violet reflections, pink actions, self-hosted Barlow text and Barlow Condensed headings bring API Sentinel into the StreamVox visual family. The original AS logo, English/Spanish interfaces, light/dark themes and monitoring workflows remain available.
 
-![Dashboard with fictional fixtures](docs/screenshots/dashboard-dark.jpg)
-![Light report with fictional fixtures](docs/screenshots/reports-light.jpg)
+GitHub Pages hosts the bilingual project presentation and an interactive **fictional** recovery exercise. It does not host FastAPI or PostgreSQL and cannot monitor visitors' servers. Real monitoring runs locally.
+
+## Screenshots
+
+These captures show the actual React application with **synthetic, read-only API fixtures** for visual testing. They are not measurements from a production service, customer or personal server. All fixture URLs use example.com and no outbound probes run. The screenshot fixture server is not the real monitoring backend.
+
+![API Sentinel dashboard in English, dark theme](docs/screenshots/dashboard-dark.jpg)
+
+<details><summary>Light theme</summary>
+
+![API Sentinel dashboard in English, light theme](docs/screenshots/dashboard-light.jpg)
+
+</details>
+
+<details><summary>Historical reports</summary>
+
+![Light-theme report with fictional availability and latency samples](docs/screenshots/reports-light.jpg)
+
+</details>
+
+<details><summary>Mobile layout in Spanish</summary>
+
+![Spanish mobile dashboard with fictional services](docs/screenshots/dashboard-mobile.jpg)
+
+</details>
 
 ## Stack
 
@@ -65,6 +92,25 @@ unset SENTINEL_TEST_DATABASE_URL
 ```
 
 106 backend tests and 24 frontend tests passed locally on Windows with an isolated PostgreSQL 18 cluster. The [first real GitHub Actions run](https://github.com/wasatnight/api-sentinel/actions/runs/41297019150) also passed on Ubuntu 24.04 with Python 3.12, Node 22 and PostgreSQL 18, including migrations, tests, Ruff, schema verification, build and npm audit. Native WSL2 installation/startup remains unverified on this computer. See [validation](docs/VALIDATION.md).
+
+## Website and frontend preview
+
+```bash
+npm ci
+npm run build:pages
+# Static output is written into docs/ without deleting the documentation.
+```
+
+GitHub Pages serves `main:/docs` at https://wasatnight.github.io/api-sentinel/. Its example uses the existing browser-only SampleWorkspace component; it sends no monitoring requests. The website's theme and language are stored in the visitor's browser. Documentation remains accessible from the repository.
+
+For a reproducible, read-only visual preview of the **local dashboard**, without configuring a database:
+
+```bash
+npm run preview:fixtures
+# Open http://127.0.0.1:5175/
+```
+
+This helper serves generated sample responses on loopback. It does not save services, run probes, or replace the real backend. Use the installation instructions above for working persistence and monitoring.
 
 ## Security and scope
 

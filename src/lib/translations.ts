@@ -406,3 +406,16 @@ Object.assign(spanish, {
   'Apply framing': 'Aplicar encuadre',
   'JPG, PNG or WebP · up to 5 MB. Choose your avatar zoom and position before saving. Images stay in this browser.': 'JPG, PNG o WebP · hasta 5 MB. Elige el zoom y la posición del avatar antes de guardar. Las imágenes permanecen en este navegador.'
 });
+
+Object.assign(spanish, {
+  "Track API availability, response times and incidents.": "Consulta la disponibilidad, los tiempos de respuesta y los incidentes de tus APIs.",
+  "Activity spectrum": "Espectro de actividad",
+  "Try sample data": "Probar con datos de ejemplo",
+  "Sample workspace": "Espacio de ejemplo",
+  "Fictional services and results. This exercise runs in your browser.": "Servicios y resultados ficticios. Este ejercicio se ejecuta en tu navegador.",
+  "Run sample check": "Ejecutar comprobación de ejemplo",
+  "Reset sample": "Reiniciar ejemplo",
+  "Simulated HTTP {code}": "HTTP simulado {code}",
+  "Choose a service to inspect its latest sample result.": "Selecciona un servicio para consultar su último resultado de ejemplo.",
+  "Activity by hour": "Actividad por hora"
+});

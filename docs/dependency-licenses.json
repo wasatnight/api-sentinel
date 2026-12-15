@@ -273,6 +273,12 @@
       "optional": true
     },
     {
+      "package": "@fontsource/barlow-semi-condensed",
+      "version": "5.3.0",
+      "license": "OFL-1.1",
+      "optional": false
+    },
+    {
       "package": "@jridgewell/gen-mapping",
       "version": "0.3.13",
       "license": "MIT",

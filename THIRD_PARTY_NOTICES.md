@@ -52,7 +52,7 @@ Project code is licensed under MIT (see LICENSE). Dependencies remain under upst
 
 ## npm graph
 
-161 dependency entries including optional platform binaries. SPDX metadata and versions are recorded in docs/dependency-licenses.json. Installed upstream license texts are retained under docs/licenses; uninstalled platform-specific optional artifacts were not downloaded for this review. Re-run inventory and review notices when dependencies change.
+162 dependency entries including optional platform binaries. SPDX metadata and versions are recorded in docs/dependency-licenses.json. Installed upstream license texts are retained under docs/licenses; uninstalled platform-specific optional artifacts were not downloaded for this review. Re-run inventory and review notices when dependencies change.
 
 ## References
 
@@ -61,3 +61,8 @@ Project code is licensed under MIT (see LICENSE). Dependencies remain under upst
 - https://github.com/browserslist/caniuse-lite (CC-BY data)
 - https://lucide.dev/license (icons)
 - https://choosealicense.com/licenses/mit/ (approved project license)
+
+Barlow Semi Condensed is bundled locally via Fontsource 5.3.0 under the SIL Open Font License 1.1. See [the font notice](docs/licenses/barlow-semi-condensed-OFL.txt).
+
+## Self-hosted Barlow family
+Barlow and Barlow Condensed are distributed under SIL Open Font License 1.1. Font binaries and their license texts are included in public/brand and the generated docs/brand directory. The visual palette references the owner's StreamVox project; no StreamVox application logic is included.
