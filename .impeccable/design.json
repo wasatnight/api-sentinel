@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T23:12:14.362Z",
+  "title": "Design System: API Sentinel",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "bg"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "surface"
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "rail"
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "field"
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "raised"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "line"
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "text"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "muted"
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "accent"
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "accent ink"
+      },
+      "selected": {
+        "role": "neutral",
+        "displayName": "selected"
+      },
+      "good": {
+        "role": "secondary",
+        "displayName": "good"
+      },
+      "caution": {
+        "role": "secondary",
+        "displayName": "caution"
+      },
+      "bad": {
+        "role": "secondary",
+        "displayName": "bad"
+      },
+      "missing": {
+        "role": "secondary",
+        "displayName": "missing"
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "blue"
+      },
+      "glass-edge": {
+        "role": "neutral",
+        "displayName": "glass edge"
+      },
+      "glass-highlight": {
+        "role": "neutral",
+        "displayName": "glass highlight"
+      },
+      "popover": {
+        "role": "neutral",
+        "displayName": "popover"
+      },
+      "control-ring": {
+        "role": "neutral",
+        "displayName": "control ring"
+      },
+      "bg-light": {
+        "role": "neutral",
+        "displayName": "bg light"
+      },
+      "surface-light": {
+        "role": "neutral",
+        "displayName": "surface light"
+      },
+      "rail-light": {
+        "role": "neutral",
+        "displayName": "rail light"
+      },
+      "field-light": {
+        "role": "neutral",
+        "displayName": "field light"
+      },
+      "raised-light": {
+        "role": "neutral",
+        "displayName": "raised light"
+      },
+      "line-light": {
+        "role": "neutral",
+        "displayName": "line light"
+      },
+      "text-light": {
+        "role": "neutral",
+        "displayName": "text light"
+      },
+      "muted-light": {
+        "role": "neutral",
+        "displayName": "muted light"
+      },
+      "accent-light": {
+        "role": "primary",
+        "displayName": "accent light"
+      },
+      "accent-ink-light": {
+        "role": "primary",
+        "displayName": "accent ink light"
+      },
+      "selected-light": {
+        "role": "neutral",
+        "displayName": "selected light"
+      },
+      "good-light": {
+        "role": "secondary",
+        "displayName": "good light"
+      },
+      "caution-light": {
+        "role": "secondary",
+        "displayName": "caution light"
+      },
+      "bad-light": {
+        "role": "secondary",
+        "displayName": "bad light"
+      },
+      "missing-light": {
+        "role": "secondary",
+        "displayName": "missing light"
+      },
+      "blue-light": {
+        "role": "secondary",
+        "displayName": "blue light"
+      },
+      "glass-edge-light": {
+        "role": "neutral",
+        "displayName": "glass edge light"
+      },
+      "glass-highlight-light": {
+        "role": "neutral",
+        "displayName": "glass highlight light"
+      },
+      "popover-light": {
+        "role": "neutral",
+        "displayName": "popover light"
+      },
+      "control-ring-light": {
+        "role": "neutral",
+        "displayName": "control ring light"
+      }
+    },
+    "shadows": [
+      {
+        "name": "glass-dark",
+        "value": "0 10px 28px #05040844",
+        "purpose": "glass-dark"
+      },
+      {
+        "name": "shell-dark",
+        "value": "0 14px 36px #05040855",
+        "purpose": "shell-dark"
+      },
+      {
+        "name": "glass-light",
+        "value": "0 10px 28px #47255312",
+        "purpose": "glass-light"
+      },
+      {
+        "name": "shell-light",
+        "value": "0 14px 36px #47255316",
+        "purpose": "shell-light"
+      },
+      {
+        "name": "primary",
+        "value": "inset 0 1px #ffd8f055,0 5px 15px #08040d33",
+        "purpose": "primary"
+      },
+      {
+        "name": "preview",
+        "value": "0 24px 70px #04020766",
+        "purpose": "preview"
+      },
+      {
+        "name": "preview-light",
+        "value": "0 24px 70px #55213e22",
+        "purpose": "preview-light"
+      }
+    ],
+    "motion": [
+      {
+        "name": "feedback",
+        "value": "180ms ease; transform 250ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Inherited action feedback"
+      },
+      {
+        "name": "overlays",
+        "value": "280ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Inherited dialog/drawer"
+      },
+      {
+        "name": "site-arrival",
+        "value": "650ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Title translates 14px to zero only without reduced motion"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "shell",
+        "value": "1280px"
+      },
+      {
+        "name": "metrics",
+        "value": "950px"
+      },
+      {
+        "name": "site-compact",
+        "value": "800px"
+      },
+      {
+        "name": "drawer",
+        "value": "680px"
+      },
+      {
+        "name": "site-mobile",
+        "value": "600px"
+      },
+      {
+        "name": "profile",
+        "value": "520px"
+      },
+      {
+        "name": "actions",
+        "value": "480px"
+      },
+      {
+        "name": "editor",
+        "value": "420px"
+      }
+    ],
+    "accessibility": {
+      "focus": "2px solid accent; 3px offset; public links 5px offset",
+      "reducedMotion": "Application animations/transitions none; inherited scroll-behavior auto",
+      "forcedColors": "Canvas/CanvasText with visible principal boundaries",
+      "validation": "Rendered desktop/mobile review completed with fresh fictional-fixture screenshots; backend remains local"
+    },
+    "provenance": {
+      "authority": "Pinned owner StreamVox Violeta Líquida reference",
+      "sources": [
+        "src/liquid.css",
+        "src/site.css",
+        "src/theme.css",
+        "src/ProjectSite.tsx"
+      ],
+      "logo": "Existing src/assets/api-sentinel-logo.png unchanged"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Rose capsule, dark preview",
+      "html": "<button class=\"action\">Add service</button>",
+      "css": ".action{font:700 14px Barlow,sans-serif;border:1px solid #f5b2e5;border-radius:999px;background:#f09bd9;color:#260f30;padding:10px 17px;min-height:42px;box-shadow:inset 0 1px #ffd8f055,0 5px 15px #08040d33}.action:hover:not(:disabled){background:#ffb0e6}.action:focus-visible{outline:2px solid #f995d2;outline-offset:3px}.action:disabled{opacity:.52;cursor:not-allowed}"
+    }
+  ],
+  "narrative": {
+    "northStar": "StreamVox · Violeta Líquida",
+    "overview": "Pinned StreamVox visual replacement; retain API Sentinel identity, monitoring workflows, languages and themes.",
+    "keyCharacteristics": [
+      "Rose capsules",
+      "Graphite panels and violet ambient light",
+      "Barlow and Barlow Condensed"
+    ],
+    "rules": [
+      {
+        "name": "The Floating Bars Rule",
+        "body": "Main stays transparent; sidebar/topbar use 16px blur; repeated cards use tonal layering.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve identity and product truth.",
+      "Do label fictional data."
+    ],
+    "donts": [
+      "Do not imply Pages runs monitoring.",
+      "Do not claim unverified screenshot acceptance."
+    ]
+  }
+}
